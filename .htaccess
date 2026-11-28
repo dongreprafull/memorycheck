@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(settings\.json|questions\.json)$">
+Require all denied
+</FilesMatch>
