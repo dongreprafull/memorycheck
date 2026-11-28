@@ -1,21 +1,12 @@
 # MemoryCheck MVP
 
-Mobile-first PHP cognitive-exercise website for Hostinger.
+Mobile-first PHP website for Hostinger: 7 stages, 35 cognitive exercises; first two stages free; demo unlock; admin settings; privacy and disclaimer pages.
 
-## Package
-Download the deployment ZIP from the project chat attachment: MemoryCheck_Hostinger_MVP.zip. Extract it into your Hostinger site's public_html so index.php is at the web root.
+## Deploy to Hostinger
+Connect this repository using Hostinger Git deployment or upload/extract the ZIP. Website files belong in the site's public_html root. Ensure data/ is writable as needed. Visit /admin.php and change the initial admin password.
 
-## MVP included in ZIP
-- 7 stages, 35 exercise questions
-- Stages 1–2 free; later stages demo gated
-- Responsive UI, results summary, admin settings
-- Privacy and health disclaimer pages
+## Payment status
+Payment link redirect is configurable, but payment verification/webhook is not implemented. The demo gate is not production-secure and can be bypassed. Do not launch paid traffic or accept payments until payment verification is implemented.
 
-## Hostinger
-1. Upload and extract ZIP in public_html.
-2. Set data folder permissions appropriately (normally 755/775 as needed).
-3. Visit /admin.php and change the default password immediately.
-4. Configure checkout URL in admin settings.
-
-## Important
-This is a demo MVP, not a validated Alzheimer's screening instrument. Payment gating is not server-verified; do not launch paid traffic or accept payments until a payment webhook and server-side verification are implemented and privacy/compliance requirements are reviewed.
+## Health and compliance
+Not a medical screening or diagnostic instrument. Do not infer or advertise disease risk from scores. Review privacy, advertising, accessibility and local legal requirements before launch.
